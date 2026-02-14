@@ -1,0 +1,9 @@
+.venv/
+.venv/
+__pycache__/
+*.pyc
+saved_songs/
+songs_wav/
+*.mp3
+*.wav
+.DS_Store
